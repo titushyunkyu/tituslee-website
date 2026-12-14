@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://tituslee.com/images/vlsischematic.png">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -87,7 +87,7 @@ gtag('config', 'G-L6HJ0LZD7X');
 
   <section class="masthead">
     <div class="shell">
-      <p class="eyebrow rise" style="--d:60ms">13 Projects</p>
+      <p class="eyebrow rise" style="--d:60ms">14 Projects</p>
       <h1 class="rise" style="--d:150ms">Project Portfolio</h1>
       <p class="rise" style="--d:280ms">
         A selection of my hardware and software projects. Each one links to its
@@ -102,10 +102,24 @@ gtag('config', 'G-L6HJ0LZD7X');
       <button class="chip" data-filter="All" aria-pressed="true">All</button>
       <button class="chip" data-filter="Hardware" aria-pressed="false">Hardware</button>
       <button class="chip" data-filter="Software" aria-pressed="false">Software</button>
-      <span class="filter__count" data-count>13 Projects</span>
+      <span class="filter__count" data-count>14 Projects</span>
     </div>
 
     <div class="projects">
+      <article class="project reveal" data-category="Hardware" data-order="14">
+        <figure class="project__figure">
+          <img src="images/radar_sensor.jpeg" alt="Leash-mounted radar prototype during an outdoor test with a dog" loading="lazy" decoding="async">
+        </figure>
+        <div class="project__body">
+          <span class="tag">Hardware</span>
+          <h2 class="project__title">
+            <a href="https://github.com/titushyunkyu/HooLetTheDogsOut" target="_blank" rel="noopener">Radar-Based Early-Warning System for Dog Walkers &ndash; Python / Raspberry Pi<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </h2>
+          <p class="project__desc">Co-developed a leash-mounted prototype with TI AWR6843AOPEVM 60 GHz FMCW radar, Raspberry Pi 5, an IMU, and haptic feedback. Reduced chirp slope to extend theoretical range from 7.27 m to 9.95 m and tuned detection thresholds. Implemented Python tracking with hybrid DBSCAN and Kalman filtering. Recorded 95.8% success in outdoor moving-target replay and 198.5 ms maximum software alert latency in live tests.</p>
+          <a class="project__link" href="images/CapstoneFinalReport_HooLetTheDogsOut.pdf" target="_blank" rel="noopener">View Report <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
       <article class="project reveal" data-category="Hardware" data-order="13">
         <figure class="project__figure">
           <img src="images/vlsischematic.png" alt="Cadence schematic of the low-power 1Mb SRAM design" loading="lazy" decoding="async">
@@ -115,7 +129,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="images/Neveractive__LLC_Design_Report.pdf" target="_blank" rel="noopener">Low-Power 1Mb SRAM Design &ndash; Cadence<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">Designed and verified a 1 Mb low-power SRAM in FreePDK 45nm technology using a hierarchical 16-bank architecture with 6T bitcells, row/column decoding, sense amplifiers, write drivers, pass-gate output multiplexing, and an output latch. Implemented selective enabling to reduce unnecessary switching activity and added MTCMOS leakage reduction for inactive decoder logic. Verified read/write functionality through transistor-level simulations, RC-pi simulation models, and PVT corner testing.</p>
+          <p class="project__desc">Designed a 1 Mb low-power SRAM in FreePDK 45 nm with 16 banks of 6T bitcells, row and column decoders, sense amplifiers, and write drivers. Reduced switching with selective enabling and cut leakage in inactive decoders using MTCMOS. Verified read and write operations through transistor-level simulations, RC-pi models, and PVT corner testing.</p>
           <a class="project__link" href="images/Neveractive__LLC_Design_Report.pdf" target="_blank" rel="noopener">View Report <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -129,7 +143,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/riscv-32i-cpu.git" target="_blank" rel="noopener">Pipelined RISC-V CPU &ndash; Verilog / Quartus<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">Designed and verified a RISC-V 32I CPU in Verilog, progressing from core datapath and control logic to a five-stage pipelined implementation. Implemented pipeline registers across the Fetch, Decode, Execute, Memory, and Writeback stages, along with hazard handling for register forwarding, load-use stalls, and branch flushes. Verified full CPU functionality in ModelSim using custom RISC-V assembly tests for arithmetic, logic, shifting, comparisons, load/store operations, jumps, and branches.</p>
+          <p class="project__desc">Designed a five-stage RV32I CPU in Verilog, starting with the core datapath and control logic. Implemented pipeline registers and hazard handling for register forwarding, load-use stalls, and branch flushes. Verified arithmetic, logic, shifts, comparisons, loads and stores, jumps, and branches in ModelSim using custom RISC-V assembly tests.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/riscv-32i-cpu.git" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -157,7 +171,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/Embedded-Music-Player" target="_blank" rel="noopener">Embedded Music Player &ndash; C / MSPM0<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">Developed an embedded music player on the TI MSPM0G3507 LaunchPad with the BOOSTXL-EDUMKII BoosterPack using C and bare-metal programming. Implemented PWM-based audio generation using hardware timers and prescalers to play a predefined song on the buzzer, and designed a finite state machine (FSM) to handle play/pause control via push buttons while displaying real-time note information on the LCD. Configured peripherals by referencing microcontroller and peripheral datasheets, integrating timers, GPIO, PWM, and LCD interfaces to demonstrate low-level firmware development and real-time embedded system design.</p>
+          <p class="project__desc">Developed a bare-metal C music player on the TI MSPM0G3507 LaunchPad with the BOOSTXL-EDUMKII BoosterPack. Configured timers and prescalers to drive the buzzer with PWM. Implemented a finite state machine for button-controlled playback and displayed the current note on the LCD. Integrated the timers, GPIO, and LCD using peripheral datasheets.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/Embedded-Music-Player" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -171,7 +185,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/course-review-application" target="_blank" rel="noopener">Course Review App &ndash; Java / SQLite<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">JavaFX desktop CRUD application built using an MVC architecture with JDBC-based SQLite persistence. Supports user authentication, course creation, flexible course search, and anonymous course reviews with aggregated ratings and timestamped updates. I implemented the course reviews scene, handled review create/edit/delete logic, enforced single-review constraints per user, and contributed to debugging and validation.</p>
+          <p class="project__desc">Implemented the course review screen for a JavaFX desktop app built with MVC and SQLite via JDBC. Added review creation, editing, and deletion, enforced one review per user per course, and contributed to debugging and validation. The app supports authentication, course creation and search, and anonymous reviews with aggregate ratings and timestamped updates.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/course-review-application" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -185,7 +199,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="images/Audio_Analyzer_Project_Report.pdf" target="_blank" rel="noopener">Audio Analyzer PCB &ndash; KiCad / Multisim<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">This project involved designing and building an audio analyzer PCB that lights up LEDs in real time based on audio input. By combining a summing amplifier, high-pass and low-pass filters, peak detectors, and two types of LED drivers (analog and PWM), the system separates audio into treble and bass frequencies. The circuit lights up green LEDs for high-pitched sounds (e.g., snares, guitar solos) and red LEDs for bass (e.g., kicks), providing a real-time visual representation of music. I tested the system with &ldquo;Seven Nation Army&rdquo; and verified the response using simulations and physical measurements.</p>
+          <p class="project__desc">Designed and built an audio analyzer PCB that lights green LEDs for treble and red LEDs for bass. Used a summing amplifier, high- and low-pass filters, peak detectors, and analog and PWM LED drivers to split the signal and drive the LEDs in real time. Tested the board with &ldquo;Seven Nation Army&rdquo; and verified its response through simulations and bench measurements.</p>
           <a class="project__link" href="images/Audio_Analyzer_Project_Report.pdf" target="_blank" rel="noopener">View Report <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -199,7 +213,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/vocal-isolation-signal-processing" target="_blank" rel="noopener">Vocal Isolation App &ndash; Python<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">This project applies signal processing techniques to isolate vocals from a mixed audio track using spectral gating and harmonic/percussive source separation (HPSS). The method leverages time-frequency analysis to suppress background instrumentation while enhancing vocal content. Spectral gating is used to attenuate non-vocal frequency bins, while HPSS cleanly separates harmonic (e.g., vocals, synths) and percussive (e.g., drums) components.</p>
+          <p class="project__desc">Developed a Python app to isolate vocals from mixed audio tracks. Used time-frequency analysis and spectral gating to attenuate frequency bins associated with background instrumentation. Applied harmonic/percussive source separation (HPSS) to distinguish drum hits from sustained components such as vocals and synths, then combined the techniques to reduce accompaniment.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/vocal-isolation-signal-processing" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -213,7 +227,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/FIFA-Scouting-Recommender" target="_blank" rel="noopener">FIFA Scouting Recommender &ndash; Python<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">This project is a machine learning tool that helps soccer managers find affordable players with similar attributes to elite stars using the FIFA 2024 dataset. It combines K-Nearest Neighbors with clustering algorithms (K-Means and HDBSCAN) to group players by playstyle and recommend hidden talent. PCA visualizations and silhouette scores assess cluster quality. This project highlights my skills in data preprocessing, clustering, and visual analytics with scikit-learn and matplotlib.</p>
+          <p class="project__desc">Built a Python scouting tool to recommend lower-cost players with attributes similar to elite players in the FIFA 2024 dataset. Used k-nearest neighbors to find comparable players and k-means and HDBSCAN to group them by playstyle. Evaluated cluster quality with PCA plots and silhouette scores using scikit-learn and Matplotlib.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/FIFA-Scouting-Recommender" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -227,7 +241,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="images/Boost_Converter_Project_Report.pdf" target="_blank" rel="noopener">Boost Converter Circuit &ndash; KiCad / Multisim<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">As part of my applied circuits coursework, I designed, simulated, and constructed a boost converter circuit to step up a 5V supply voltage to a stable 14.11V output. I completed the full design cycle, including schematic creation and PCB layout in KiCad, ordering the PCB, soldering components, and implementing the circuit. A 555 timer generated a PWM signal with a 78% duty cycle at 1 kHz to drive the MOSFET, enabling efficient energy storage and voltage regulation.</p>
+          <p class="project__desc">Designed, simulated, and built a boost converter that stepped a 5 V input up to a stable 14.11 V output. Created the schematic and PCB layout in KiCad, ordered the board, and soldered the components. Configured a 555 timer to drive the MOSFET with a 1 kHz PWM signal at a 78% duty cycle.</p>
           <a class="project__link" href="images/Boost_Converter_Project_Report.pdf" target="_blank" rel="noopener">View Report <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -241,7 +255,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/8-bit-cpu/tree/main" target="_blank" rel="noopener">8-bit CPU &ndash; VHDL / Quartus<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">The CPU features a 5-bit address bus with access to 32 memory locations and supports operations such as load, store, addition, subtraction, and branching. The simple_cpu module integrates an opcode decoder, instruction sequencer, control signals logic, and a datapath. The datapath includes an ALU (with an adder-subtractor and full-adder), a parser, tri-state buffers, and a zero flag. Custom assembly code was programmed and tested using Quartus&rsquo; simulation tools and a hierarchical testbench to ensure functionality.</p>
+          <p class="project__desc">Designed an 8-bit VHDL CPU with a 5-bit address bus, 32 addressable memory locations, and support for load, store, arithmetic, and branch instructions. Integrated an opcode decoder, instruction sequencer, control logic, and a datapath with an ALU, parser, tri-state buffers, and zero flag. Verified instruction behavior in Quartus using custom assembly programs and a hierarchical testbench.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/8-bit-cpu/tree/main" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -255,7 +269,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/EPL-match-predictor" target="_blank" rel="noopener">EPL Match Predictor &ndash; Python<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">This project is an advanced machine learning project designed to predict the outcomes of English Premier League matches. The project encompasses a comprehensive web scraper that collects historical and future match data from the web, ensuring the model is trained on the most up-to-date information. Utilizing this data, this project leverages a Random Forest Classifier to determine whether a team will win, draw, or lose based on various match features. The model has been fine-tuned through hyperparameter optimization and addresses class imbalance through oversampling techniques.</p>
+          <p class="project__desc">Built a Python model to predict wins, draws, and losses in English Premier League matches. Developed a web scraper to collect historical results and upcoming fixtures, then trained a random forest classifier on features from past matches. Tuned the model&rsquo;s hyperparameters and oversampled underrepresented outcomes during training.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/EPL-match-predictor" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -269,7 +283,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/wordle-solver" target="_blank" rel="noopener">Wordle Solver &ndash; Python<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">This project is a Python-based Wordle solver that uses information theory concepts such as entropy and probability to recommend the best possible guesses. This solver aims to efficiently solve Wordle puzzles by calculating the information gain of each guess and selecting the optimal word based on combined entropy and probability scores. The program performed an average of 3.6 guesses per word in a simulation of 1000 trials.</p>
+          <p class="project__desc">Developed a Python solver that recommends guesses for Wordle. Estimated the information gain of each guess by how its possible feedback patterns divide the remaining answers. Combined entropy and answer probability to rank candidate words. Evaluated the strategy over 1,000 simulated games and averaged 3.6 guesses per word.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/wordle-solver" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
@@ -283,7 +297,7 @@ gtag('config', 'G-L6HJ0LZD7X');
           <h2 class="project__title">
             <a href="https://github.com/titushyunkyu/tituslee-website" target="_blank" rel="noopener">Personal Portfolio Website &ndash; HTML / CSS / JS<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </h2>
-          <p class="project__desc">This project is my personal, professional portfolio website, which is the very website you are currently on. This website was created using HTML, CSS, and JavaScript. The server is hosted through GitHub, and the domain is registered and bought through Namecheap.</p>
+          <p class="project__desc">Built a responsive portfolio with HTML, CSS, and JavaScript to showcase engineering projects and experience. Added hardware and software filters, keyboard-navigable tabs, and a light and dark theme toggle that remembers the visitor&rsquo;s choice. Deployed the static site on GitHub Pages and configured a custom domain through Namecheap.</p>
           <a class="project__link" href="https://github.com/titushyunkyu/tituslee-website" target="_blank" rel="noopener">View Repository <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </article>
